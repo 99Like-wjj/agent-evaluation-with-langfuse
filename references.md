@@ -2,6 +2,12 @@
 
 资料在 2026-11-04 初核；2026-11-05 再次核对本轮涉及的取数、结果统计、脱敏、版本迁移与选型资料。2026-11-06 进一步核对整套体系的建设流程、裁判校准、实验比较与线上评价。平台文档用于确认产品能力和版本条件；工程文章用于理解评价方法和组织实践。它们不代表本文项目已经启用相应功能。
 
+## 建议先读的三篇
+
+1. 从场景选评测指标。看商家巡检怎样设定通过条件，以及业务专家怎样校准标准。[美团《商家 AI 助手的评测与优化闭环实践》§2.2](https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html#_2-2-定义成功标准与判定方法) · [§3.1](https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html#_3-1-校准评测器)
+2. 写裁判提示词。看 Honeycomb 案例如何用领域规则、专家示例和待评数据组成一条可复用的提示词。[Hamel Husain 的 LLM-as-a-Judge 实战第 5 步](https://hamel.dev/blog/posts/llm-judge/#step-5-build-your-llm-as-a-judge-iteratively)
+3. 用 Dataset Item 给裁判传入本条预期。阅读时留意样例对事实覆盖和工具顺序的判定口径。[Langfuse Agent Evaluation Cookbook 第 4 步](https://langfuse.com/guides/cookbook/example_pydantic_ai_mcp_agent_evaluation#step-4-create-evaluation-dataset) · [第 5 步](https://langfuse.com/guides/cookbook/example_pydantic_ai_mcp_agent_evaluation#step-5-set-up-evaluators)
+
 ## Langfuse 接入、实验与评估器
 
 - [SDK 概览](https://langfuse.com/docs/observability/sdk/overview)：SDK 的用途和服务端版本要求。
@@ -16,7 +22,9 @@
 
 ## Agent 评测方法
 
-- Anthropic：[Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)。区分运行记录与最终状态，结合程序、模型和人工评价。
+- 理解运行记录与最终状态的区别，以及多次尝试时衡量成功的两种口径。[Anthropic《Demystifying evals for AI agents》](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) · [pass@k 与 pass^k](https://www.anthropic.com/research/demystifying-evals-for-ai-agents#how-to-think-about-non-determinism-in-evaluations-for-agents)
+- 看任务完成后如何用数据库状态检验业务结果。[τ-bench 论文](https://arxiv.org/abs/2406.12045)
+- 围绕一种具体失败写出判定边界、正反例和边界例，并定义结构化输出。[Hamel / Shreya 的 Write Judge Prompt](https://github.com/hamelsmu/evals-skills/blob/main/skills/write-judge-prompt/SKILL.md)
 - LangChain：[Evaluating Deep Agents: Our Learnings](https://www.langchain.com/blog/evaluating-deep-agents-our-learnings)。单步、完整轮次、多轮、产物和测试环境的实践。
 - LangChain：[agentevals](https://github.com/langchain-ai/agentevals)。轨迹评价、顺序/无序及部分匹配方式，帮助理解如何给合理路径留出空间。
 - LangSmith：[复杂 Agent 评测教程](https://docs.langchain.com/langsmith/evaluate-complex-agent)。最终响应、执行路径和单步检查的实现示例。
@@ -25,7 +33,7 @@
 
 ## 中文工程阅读
 
-- 美团技术团队：[Agent 评测漫谈](https://tech.meituan.com/2026/08/07/Agent-Evaluation.html)。由业务目标理解结果、过程、效率与风险。
+- 由业务目标理解结果、过程、效率与风险。§2.3 进一步说明怎样下钻指标并保留「未知」。[美团《Agent 评测漫谈》§2.3](https://tech.meituan.com/2026/08/07/Agent-Evaluation.html#_2-3-使用-人人一致、人机一致-的方法论对齐主观评测)
 - 美团技术团队：[Agent 评测白皮书：评测全览](https://tech.meituan.com/2026/09/10/Agent-Evaluation-White-Paper-01.html)。从实践问题逐步组织评测工作。
 - 阿里云开发者社区：[基于 AgentLoop 的 Harness 评测实践](https://developer.aliyun.com/article/1758156)。以具体任务说明评价对象、记录与判断方式。
 
