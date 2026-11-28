@@ -1,83 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2240" viewBox="0 0 1440 2240" role="img"><title>从观测接入到持续评测，整套体系怎样搭起来</title><desc>先用少量场景校准方法，再扩展黄金集与自动化；运行时分别安排回归、冒烟和线上评价。</desc>
-<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC","Segoe UI",sans-serif}</style>
-<defs><marker id="a0" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#356eb2"/></marker><marker id="a1" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#167f7d"/></marker><marker id="a2" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#a87024"/></marker><marker id="a3" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#775a9c"/></marker><marker id="a4" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#203848"/></marker><marker id="a5" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#5b7280"/></marker></defs>
-<rect width="1440" height="2240" fill="#fbfcfc"/>
-<text x="48" y="66" font-size="34" fill="#203848" text-anchor="start" font-weight="700">从观测接入到持续评测，整套体系怎样搭起来</text>
-<text x="48" y="110" font-size="21" fill="#5b7280" text-anchor="start">先用少量场景校准方法，再扩展黄金集与自动化；运行时分别安排回归、冒烟和线上评价。</text>
-<rect x="1240" y="36" width="150" height="40" rx="20" fill="#edf2f4" stroke="none" stroke-width="2"/>
-<text x="1315" y="64" font-size="19" fill="#5b7280" text-anchor="middle">建设流程</text>
-<line x1="48" x2="1392" y1="144" y2="144" stroke="#dce5e9"/>
-<rect x="220" y="190" width="1000" height="128" rx="15" fill="#fff" stroke="#356eb2" stroke-width="2"/>
-<text x="244" y="234" font-size="25" fill="#356eb2" text-anchor="start" font-weight="700">01  先接通观测</text>
-<text x="244" y="274" font-size="22" fill="#203848" text-anchor="start">选择平台，关联 BFF、Agent、模型与工具；确认执行证据和缺口</text>
-<rect x="220" y="350" width="1000" height="128" rx="15" fill="#fff" stroke="#356eb2" stroke-width="2"/>
-<text x="244" y="394" font-size="25" fill="#356eb2" text-anchor="start" font-weight="700">02  熟悉平台，核对样本与分数的关联</text>
-<text x="244" y="434" font-size="22" fill="#203848" text-anchor="start">Dataset → 应用执行 → Run / Trace → Score；知道结果从哪里来、评到哪里</text>
-<rect x="220" y="510" width="1000" height="160" rx="15" fill="#fff" stroke="#356eb2" stroke-width="2"/>
-<text x="244" y="554" font-size="25" fill="#356eb2" text-anchor="start" font-weight="700">03  按能力边界选择评测场景</text>
-<text x="244" y="594" font-size="22" fill="#203848" text-anchor="start">列出成功条件、关键依赖、主流程与边界；说明各项判断需要什么证据</text>
-<text x="244" y="626" font-size="22" fill="#203848" text-anchor="start">按场景组织 Dataset，评分口径相近的定义可以复用</text>
-<rect x="220" y="710" width="1000" height="192" rx="15" fill="#fff" stroke="#167f7d" stroke-width="2"/>
-<text x="244" y="754" font-size="25" fill="#167f7d" text-anchor="start" font-weight="700">04  先做少量用例，试评并校准裁判</text>
-<text x="244" y="794" font-size="22" fill="#203848" text-anchor="start">准备可信预期 → 采集真实响应 → 定制规则、提示词、映射与模型 → 小范围 Run</text>
-<text x="244" y="826" font-size="22" fill="#203848" text-anchor="start">人工核对合格、不合格与证据不足记录；检查范围、归属和实际开销</text>
-<text x="244" y="858" font-size="22" fill="#203848" text-anchor="start">诊断材料标明来源，失败与缺分逐项保留</text>
-<polyline points="720,318 720,350" fill="none" stroke="#356eb2" stroke-width="2.8" marker-end="url(#a0)" stroke-linejoin="round"/>
-<polyline points="720,478 720,510" fill="none" stroke="#356eb2" stroke-width="2.8" marker-end="url(#a0)" stroke-linejoin="round"/>
-<polyline points="720,670 720,710" fill="none" stroke="#167f7d" stroke-width="2.8" marker-end="url(#a1)" stroke-linejoin="round"/>
-<polyline points="720,902 720,940" fill="none" stroke="#167f7d" stroke-width="2.8" marker-end="url(#a1)" stroke-linejoin="round"/>
-<polygon points="720,940 1130,1000 720,1060 310,1000" fill="#eef7f6" stroke="#167f7d" stroke-width="2.5"/>
-<text x="720" y="1009" font-size="25" fill="#167f7d" text-anchor="middle" font-weight="700">试评结果和人工判断对齐？</text>
-<rect x="45" y="950" width="210" height="160" rx="15" fill="#fff" stroke="#a87024" stroke-width="2"/>
-<text x="69" y="994" font-size="25" fill="#a87024" text-anchor="start" font-weight="700">未对齐时</text>
-<text x="69" y="1034" font-size="22" fill="#203848" text-anchor="start">补证据、改规则</text>
-<text x="69" y="1066" font-size="22" fill="#203848" text-anchor="start">回到少量试评</text>
-<polyline points="310,1000 255,1000" fill="none" stroke="#a87024" stroke-width="2.8" marker-end="url(#a2)" stroke-linejoin="round"/>
-<rect x="264.0" y="963" width="36" height="29" rx="3" fill="#fbfcfc" stroke="none" stroke-width="2"/>
-<text x="282" y="983" font-size="20" fill="#a87024" text-anchor="middle">否</text>
-<polyline points="150,950 150,806 220,806" fill="none" stroke="#a87024" stroke-width="2.8" marker-end="url(#a2)" stroke-linejoin="round"/>
-<polyline points="720,1060 720,1135" fill="none" stroke="#167f7d" stroke-width="2.8" marker-end="url(#a1)" stroke-linejoin="round"/>
-<rect x="730.0" y="1086" width="36" height="29" rx="3" fill="#fbfcfc" stroke="none" stroke-width="2"/>
-<text x="748" y="1106" font-size="20" fill="#167f7d" text-anchor="middle">是</text>
-<rect x="220" y="1135" width="1000" height="192" rx="15" fill="#fff" stroke="#775a9c" stroke-width="2"/>
-<text x="244" y="1179" font-size="25" fill="#775a9c" text-anchor="start" font-weight="700">05  扩展黄金集，把构建流程交给 Skill</text>
-<text x="244" y="1219" font-size="22" fill="#203848" text-anchor="start">按已确认场景补齐用例，保留来源与可信预期；发布读回，按预期清单对账</text>
-<text x="244" y="1251" font-size="22" fill="#203848" text-anchor="start">人工重点审用例、提示词和首次 Run；正式运行遵守范围与预算</text>
-<text x="244" y="1283" font-size="22" fill="#203848" text-anchor="start">保留样本、应用和裁判版本，审阅通过的结果才成为基线</text>
-<polyline points="720,1327 720,1344 250,1344 250,1420" fill="none" stroke="#775a9c" stroke-width="2.8" marker-end="url(#a3)" stroke-linejoin="round"/>
-<polyline points="720,1327 720,1420" fill="none" stroke="#167f7d" stroke-width="2.8" marker-end="url(#a1)" stroke-linejoin="round"/>
-<polyline points="720,1327 720,1344 1190,1344 1190,1420" fill="none" stroke="#a87024" stroke-width="2.8" marker-end="url(#a2)" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<rect x="40" y="1420" width="420" height="250" rx="15" fill="#fff" stroke="#775a9c" stroke-width="2"/>
-<text x="64" y="1464" font-size="25" fill="#775a9c" text-anchor="start" font-weight="700">黄金集：深入质量回归</text>
-<text x="64" y="1504" font-size="22" fill="#203848" text-anchor="start">按风险、变更和约定周期运行</text>
-<text x="64" y="1536" font-size="22" fill="#203848" text-anchor="start">检查细分质量与关键约束</text>
-<text x="64" y="1568" font-size="22" fill="#203848" text-anchor="start">使用可比较的样本和评价口径</text>
-<rect x="510" y="1420" width="420" height="250" rx="15" fill="#fff" stroke="#167f7d" stroke-width="2"/>
-<text x="534" y="1464" font-size="25" fill="#167f7d" text-anchor="start" font-weight="700">06  另设全场景冒烟集</text>
-<text x="534" y="1504" font-size="22" fill="#203848" text-anchor="start">生产发版后运行代表用例</text>
-<text x="534" y="1536" font-size="22" fill="#203848" text-anchor="start">覆盖已确认场景的基本可用性</text>
-<text x="534" y="1568" font-size="22" fill="#203848" text-anchor="start">减少细节，不省关键约束</text>
-<rect x="980" y="1420" width="420" height="250" rx="15" fill="#fff" stroke="#a87024" stroke-width="2"/>
-<text x="1004" y="1464" font-size="25" fill="#a87024" text-anchor="start" font-weight="700">07  线上监测（按需）</text>
-<text x="1004" y="1504" font-size="22" fill="#203848" text-anchor="start">输入来自真实生产请求</text>
-<text x="1004" y="1536" font-size="22" fill="#203848" text-anchor="start">按规则抽样，资源允许可全量</text>
-<text x="1004" y="1568" font-size="22" fill="#203848" text-anchor="start">只评价实际传入的证据</text>
-<rect x="220" y="1760" width="1000" height="160" rx="15" fill="#fff" stroke="#167f7d" stroke-width="2"/>
-<text x="244" y="1804" font-size="25" fill="#167f7d" text-anchor="start" font-weight="700">结果复核：区分应用问题、裁判误判与证据不足</text>
-<text x="244" y="1844" font-size="22" fill="#203848" text-anchor="start">核对样本与必需指标；保留缺样本、缺分、失败和无法评分</text>
-<text x="244" y="1876" font-size="22" fill="#203848" text-anchor="start">确认原因后安排修复，不用平均分掩盖关键场景退化</text>
-<polyline points="250,1670 250,1735 370,1735 370,1760" fill="none" stroke="#775a9c" stroke-width="2.8" marker-end="url(#a3)" stroke-linejoin="round"/>
-<polyline points="720,1670 720,1760" fill="none" stroke="#167f7d" stroke-width="2.8" marker-end="url(#a1)" stroke-linejoin="round"/>
-<polyline points="1190,1670 1190,1735 1070,1735 1070,1760" fill="none" stroke="#a87024" stroke-width="2.8" marker-end="url(#a2)" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<rect x="973" y="1680" width="434" height="41" rx="0" fill="#fbfcfc" stroke="none" stroke-width="2"/>
-<text x="1190" y="1708" font-size="19" fill="#a87024" text-anchor="middle">100% 采样 ≠ 全部评分成功</text>
-<rect x="220" y="1965" width="1000" height="160" rx="15" fill="#fff" stroke="#775a9c" stroke-width="2"/>
-<text x="244" y="2009" font-size="25" fill="#775a9c" text-anchor="start" font-weight="700">审阅后更新样本、规则与基线</text>
-<text x="244" y="2049" font-size="22" fill="#203848" text-anchor="start">真实问题先查证、脱敏，再补入相应场景；修复后的结果经审阅再纳入基线</text>
-<text x="244" y="2081" font-size="22" fill="#203848" text-anchor="start">用例或裁判发生变化时保留历史，重新验证可比性</text>
-<polyline points="720,1920 720,1965" fill="none" stroke="#167f7d" stroke-width="2.8" marker-end="url(#a1)" stroke-linejoin="round"/>
-<polyline points="720,2125 720,2170 1420,2170 1420,590 1220,590" fill="none" stroke="#775a9c" stroke-width="2.8" marker-end="url(#a3)" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<rect x="912.0" y="2150" width="256" height="29" rx="3" fill="#fbfcfc" stroke="none" stroke-width="2"/>
-<text x="1040" y="2170" font-size="20" fill="#775a9c" text-anchor="middle">回到场景选择与小规模试评</text>
-<text x="48" y="2218" font-size="17" fill="#5b7280" text-anchor="start">依据项目建设经验整理；补充试评校准与持续维护，线上全量评价为可选项，不表示自动流水线已部署。</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1920" viewBox="0 0 1200 1920" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">从接通观测到维护评测体系</title><desc id="figure-desc">上半部分是搭建及试评，人工判断不一致时补证据并回到小集。下半部分区分深入回归、发布冒烟和可选的线上评价，复核后回流。</desc>
+<defs><marker id="blue-head" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#245e98"/></marker><marker id="teal-head" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#116b70"/></marker><marker id="purple-head" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#65448b"/></marker><marker id="amber-head" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#825213"/></marker></defs>
+<g font-family="Microsoft YaHei, Segoe UI, sans-serif">
+<rect x="0" y="0" width="1200" height="1920" rx="0" fill="#f7fafb" stroke="none" stroke-width="1.6"/>
+<text x="52" y="62" text-anchor="start" font-size="35" font-weight="700" fill="#183344">从接通观测到维护评测体系</text>
+<text x="52" y="99" text-anchor="start" font-size="21" font-weight="400" fill="#46606e">先用少量用例确认评得对，再扩展黄金集并安排持续检查</text>
+<rect x="52" y="127" width="1096" height="42" rx="8" fill="#e7edf1" stroke="none" stroke-width="1.6"/>
+<text x="72" y="155" text-anchor="start" font-size="22" font-weight="700" fill="#183344">搭建与试评</text>
+<rect x="52" y="188" width="1096" height="113" rx="13" fill="#edf4fc" stroke="#7ea8d2" stroke-width="1.6"/>
+<text x="72" y="220" text-anchor="start" font-size="24" font-weight="700" fill="#245e98">01  接通观测</text>
+<text x="72" y="251" text-anchor="start" font-size="21" font-weight="400" fill="#183344">选择平台，关联 BFF、Agent、模型与工具，确认执行证据和缺口。</text>
+<path d="M600 301V335" fill="none" stroke="#245e98" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue-head)"/>
+<rect x="52" y="335" width="1096" height="112" rx="13" fill="#edf4fc" stroke="#7ea8d2" stroke-width="1.6"/>
+<text x="72" y="367" text-anchor="start" font-size="24" font-weight="700" fill="#245e98">02  核对一次样本执行与评分</text>
+<text x="72" y="398" text-anchor="start" font-size="21" font-weight="400" fill="#183344">沿 Dataset → 应用执行 → Run / Trace → Score，核对分数属于哪次执行。</text>
+<path d="M600 447V480" fill="none" stroke="#245e98" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue-head)"/>
+<rect x="52" y="480" width="1096" height="125" rx="13" fill="#edf4fc" stroke="#7ea8d2" stroke-width="1.6"/>
+<text x="72" y="512" text-anchor="start" font-size="24" font-weight="700" fill="#245e98">03  选择场景和指标</text>
+<text x="72" y="543" text-anchor="start" font-size="21" font-weight="400" fill="#183344">列出成功条件、关键依赖、主流程、边界与所需证据。</text>
+<text x="72" y="572" text-anchor="start" font-size="21" font-weight="400" fill="#183344">按场景组织 Dataset，复用评分口径相近的定义。</text>
+<path d="M600 605V640" fill="none" stroke="#116b70" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#teal-head)"/>
+<rect x="52" y="640" width="1096" height="147" rx="13" fill="#edf7f6" stroke="#77b8b7" stroke-width="1.6"/>
+<text x="72" y="672" text-anchor="start" font-size="24" font-weight="700" fill="#116b70">04  用少量用例试评，和人工判定核对</text>
+<text x="72" y="703" text-anchor="start" font-size="21" font-weight="400" fill="#183344">可信预期 → 真实响应 → 配置规则、提示词、映射与模型 → 小范围 Run。</text>
+<text x="72" y="732" text-anchor="start" font-size="21" font-weight="400" fill="#183344">校准合格、不合格和证据不足。核对范围、归属和开销。</text>
+<text x="72" y="761" text-anchor="start" font-size="21" font-weight="400" fill="#183344">标明诊断材料来源，保留失败与缺分。</text>
+<path d="M344 787V829" fill="none" stroke="#116b70" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#teal-head)"/>
+<rect x="52" y="829" width="586" height="89" rx="13" fill="#edf7f6" stroke="#77b8b7" stroke-width="1.6"/>
+<text x="72" y="861" text-anchor="start" font-size="24" font-weight="700" fill="#116b70">试评与人工判断对齐了吗？</text>
+<text x="72" y="892" text-anchor="start" font-size="19" font-weight="400" fill="#183344">看证据、规则和评分结果。</text>
+<rect x="710" y="829" width="390" height="89" rx="13" fill="#fff6e7" stroke="#d6ae72" stroke-width="1.6"/>
+<text x="730" y="861" text-anchor="start" font-size="23" font-weight="700" fill="#825213">补证据或改规则</text>
+<text x="730" y="892" text-anchor="start" font-size="19" font-weight="400" fill="#183344">回到小规模试评。</text>
+<path d="M638 873H710" fill="none" stroke="#825213" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 7" marker-end="url(#amber-head)"/>
+<text x="675" y="857" text-anchor="middle" font-size="19" font-weight="700" fill="#825213">否</text>
+<path d="M1100 873H1171V712H1148" fill="none" stroke="#825213" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 7" marker-end="url(#amber-head)"/>
+<path d="M344 918V966" fill="none" stroke="#116b70" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#teal-head)"/>
+<text x="373" y="951" text-anchor="start" font-size="19" font-weight="700" fill="#116b70">是</text>
+<rect x="52" y="966" width="1096" height="154" rx="13" fill="#f4eff9" stroke="#a994c9" stroke-width="1.6"/>
+<text x="72" y="998" text-anchor="start" font-size="24" font-weight="700" fill="#65448b">05  扩展黄金集，用 Skill 构建资产</text>
+<text x="72" y="1029" text-anchor="start" font-size="21" font-weight="400" fill="#183344">按已确认的场景补齐用例，保留来源和预期。用发布清单回查配置和结果。</text>
+<text x="72" y="1058" text-anchor="start" font-size="21" font-weight="400" fill="#183344">人工重点审用例、提示词和首次 Run。正式运行遵守范围与预算。</text>
+<text x="72" y="1087" text-anchor="start" font-size="21" font-weight="400" fill="#183344">记录样本、应用和裁判版本，经审阅后保存基线。</text>
+<rect x="52" y="1161" width="1096" height="42" rx="8" fill="#e7edf1" stroke="none" stroke-width="1.6"/>
+<text x="72" y="1189" text-anchor="start" font-size="22" font-weight="700" fill="#183344">运行与维护</text>
+<rect x="52" y="1241" width="350" height="153" rx="13" fill="#f4eff9" stroke="#a994c9" stroke-width="1.6"/>
+<text x="72" y="1273" text-anchor="start" font-size="22" font-weight="700" fill="#65448b">黄金集用于深入回归</text>
+<text x="72" y="1304" text-anchor="start" font-size="20" font-weight="400" fill="#183344">按风险、变更和周期安排。</text>
+<text x="72" y="1331" text-anchor="start" font-size="20" font-weight="400" fill="#183344">检查细分质量与关键约束。</text>
+<text x="72" y="1358" text-anchor="start" font-size="20" font-weight="400" fill="#183344">用可比较的样本和评分口径。</text>
+<path d="M227 1203V1241" fill="none" stroke="#65448b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#purple-head)"/>
+<path d="M227 1394V1444" fill="none" stroke="#65448b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#purple-head)"/>
+<rect x="425" y="1241" width="350" height="153" rx="13" fill="#edf7f6" stroke="#77b8b7" stroke-width="1.6"/>
+<text x="445" y="1273" text-anchor="start" font-size="22" font-weight="700" fill="#116b70">06 发版后做全场景冒烟</text>
+<text x="445" y="1304" text-anchor="start" font-size="20" font-weight="400" fill="#183344">运行已确认场景的代表用例。</text>
+<text x="445" y="1331" text-anchor="start" font-size="20" font-weight="400" fill="#183344">核对基本可用性和关键约束。</text>
+<text x="445" y="1358" text-anchor="start" font-size="20" font-weight="400" fill="#183344">减少不必要的细节评价。</text>
+<path d="M600 1203V1241" fill="none" stroke="#116b70" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#teal-head)"/>
+<path d="M600 1394V1444" fill="none" stroke="#116b70" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#teal-head)"/>
+<rect x="798" y="1241" width="350" height="153" rx="13" fill="#fff6e7" stroke="#d6ae72" stroke-width="1.6"/>
+<text x="818" y="1273" text-anchor="start" font-size="22" font-weight="700" fill="#825213">07 按需评价线上请求</text>
+<text x="818" y="1304" text-anchor="start" font-size="20" font-weight="400" fill="#183344">按规则抽样，资源允许可全量。</text>
+<text x="818" y="1331" text-anchor="start" font-size="20" font-weight="400" fill="#183344">只评目标及其映射提供的证据。</text>
+<text x="818" y="1358" text-anchor="start" font-size="20" font-weight="400" fill="#183344">100% 采样仍需核对评分状态。</text>
+<path d="M973 1203V1241" fill="none" stroke="#825213" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 7" marker-end="url(#amber-head)"/>
+<path d="M973 1394V1444" fill="none" stroke="#825213" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 7" marker-end="url(#amber-head)"/>
+<rect x="52" y="1444" width="1096" height="143" rx="13" fill="#edf7f6" stroke="#77b8b7" stroke-width="1.6"/>
+<text x="72" y="1476" text-anchor="start" font-size="24" font-weight="700" fill="#116b70">复核结果再安排修复</text>
+<text x="72" y="1507" text-anchor="start" font-size="21" font-weight="400" fill="#183344">区分应用问题、裁判误判和证据不足，按样本与必需指标对账。</text>
+<text x="72" y="1536" text-anchor="start" font-size="21" font-weight="400" fill="#183344">保留缺样本、缺分、失败与无法评分，检查关键场景有没有退化。</text>
+<text x="72" y="1565" text-anchor="start" font-size="21" font-weight="400" fill="#183344">先确认原因，再决定怎样修复。</text>
+<path d="M600 1587V1626" fill="none" stroke="#65448b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#purple-head)"/>
+<rect x="52" y="1626" width="1096" height="128" rx="13" fill="#f4eff9" stroke="#a994c9" stroke-width="1.6"/>
+<text x="72" y="1658" text-anchor="start" font-size="24" font-weight="700" fill="#65448b">把问题补回用例，审阅后更新基线</text>
+<text x="72" y="1689" text-anchor="start" font-size="21" font-weight="400" fill="#183344">查证并脱敏，再加入相应场景。修复结果经审阅后才纳入基线。</text>
+<text x="72" y="1718" text-anchor="start" font-size="21" font-weight="400" fill="#183344">保留历史。用例或裁判变化时，重新验证结果能否比较。</text>
+<path d="M52 1690H27V543H52" fill="none" stroke="#65448b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 7" marker-end="url(#purple-head)"/>
+<rect x="52" y="1783" width="1096" height="97" rx="8" fill="white" stroke="#dbe5e9" stroke-width="1.6"/>
+<text x="72" y="1818" text-anchor="start" font-size="21" font-weight="400" fill="#46606e">从新发现的问题回到场景选择，必要时再做小规模试评。</text>
+<text x="72" y="1850" text-anchor="start" font-size="21" font-weight="400" fill="#46606e">图示依据项目建设经验和补充检查整理。线上全量评价按需选择。</text>
+</g>
 </svg>

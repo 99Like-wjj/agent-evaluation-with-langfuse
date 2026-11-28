@@ -1,72 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1420" viewBox="0 0 1440 1420" role="img"><title>Skill 如何把资料变成评测资产</title><desc>AI 理解业务与证据；程序执行发布、保存进度并核对结构和归属。</desc>
-<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC","Segoe UI",sans-serif}</style>
-<defs><marker id="a0" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#356eb2"/></marker><marker id="a1" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#167f7d"/></marker><marker id="a2" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#a87024"/></marker><marker id="a3" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#775a9c"/></marker><marker id="a4" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#203848"/></marker><marker id="a5" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#5b7280"/></marker></defs>
-<rect width="1440" height="1420" fill="#fbfcfc"/>
-<text x="48" y="66" font-size="34" fill="#203848" text-anchor="start" font-weight="700">Skill 如何把资料变成评测资产</text>
-<text x="48" y="110" font-size="21" fill="#5b7280" text-anchor="start">AI 理解业务与证据；程序执行发布、保存进度并核对结构和归属。</text>
-<rect x="1240" y="36" width="150" height="40" rx="20" fill="#edf2f4" stroke="none" stroke-width="2"/>
-<text x="1315" y="64" font-size="19" fill="#5b7280" text-anchor="middle">现有流程</text>
-<line x1="48" x2="1392" y1="144" y2="144" stroke="#dce5e9"/>
-<rect x="60" y="210" width="380" height="180" rx="15" fill="#fff" stroke="#356eb2" stroke-width="2"/>
-<text x="84" y="254" font-size="25" fill="#356eb2" text-anchor="start" font-weight="700">1  来源准备</text>
-<text x="84" y="294" font-size="22" fill="#203848" text-anchor="start">理解文档或表格</text>
-<text x="84" y="326" font-size="22" fill="#203848" text-anchor="start">保留原题、参考、UID 和出处</text>
-<text x="84" y="358" font-size="22" fill="#203848" text-anchor="start">形成 CaseSet</text>
-<rect x="530" y="210" width="380" height="180" rx="15" fill="#fff" stroke="#167f7d" stroke-width="2"/>
-<text x="554" y="254" font-size="25" fill="#167f7d" text-anchor="start" font-weight="700">2  实际响应采集</text>
-<text x="554" y="294" font-size="22" fill="#203848" text-anchor="start">检查能力、影响与授权</text>
-<text x="554" y="326" font-size="22" fill="#203848" text-anchor="start">逐题调用应用并保存结果</text>
-<text x="554" y="358" font-size="22" fill="#203848" text-anchor="start">未知状态先对账</text>
-<rect x="1000" y="210" width="380" height="180" rx="15" fill="#fff" stroke="#775a9c" stroke-width="2"/>
-<text x="1024" y="254" font-size="25" fill="#775a9c" text-anchor="start" font-weight="700">3  证据审阅与设计</text>
-<text x="1024" y="294" font-size="22" fill="#203848" text-anchor="start">逐题判断材料是否够用</text>
-<text x="1024" y="326" font-size="22" fill="#203848" text-anchor="start">分别设计初期四项评估器</text>
-<text x="1024" y="358" font-size="22" fill="#203848" text-anchor="start">需要时补读或说明缺口</text>
-<polyline points="440,300 530,300" fill="none" stroke="#167f7d" stroke-width="2.8" marker-end="url(#a1)" stroke-linejoin="round"/>
-<rect x="441.0" y="261" width="88" height="27" rx="3" fill="#fbfcfc" stroke="none" stroke-width="2"/>
-<text x="485" y="279" font-size="18" fill="#167f7d" text-anchor="middle">完整构建</text>
-<polyline points="910,300 1000,300" fill="none" stroke="#775a9c" stroke-width="2.8" marker-end="url(#a3)" stroke-linejoin="round"/>
-<rect x="60" y="565" width="380" height="190" rx="15" fill="#fff" stroke="#356eb2" stroke-width="2"/>
-<text x="84" y="609" font-size="25" fill="#356eb2" text-anchor="start" font-weight="700">独立发布 Dataset</text>
-<text x="84" y="649" font-size="22" fill="#203848" text-anchor="start">只发布源样本并读回版本</text>
-<text x="84" y="681" font-size="22" fill="#203848" text-anchor="start">不采集应用，不依赖模型</text>
-<text x="84" y="713" font-size="22" fill="#203848" text-anchor="start">可以在此交付</text>
-<polyline points="250,390 250,565" fill="none" stroke="#356eb2" stroke-width="2.8" marker-end="url(#a0)" stroke-linejoin="round"/>
-<rect x="177.2" y="469" width="145.60000000000002" height="29" rx="3" fill="#fbfcfc" stroke="none" stroke-width="2"/>
-<text x="250" y="489" font-size="20" fill="#356eb2" text-anchor="middle">Dataset-only</text>
-<rect x="530" y="565" width="380" height="190" rx="15" fill="#fff" stroke="#775a9c" stroke-width="2"/>
-<text x="554" y="609" font-size="25" fill="#775a9c" text-anchor="start" font-weight="700">5  发布与读回</text>
-<text x="554" y="649" font-size="22" fill="#203848" text-anchor="start">创建或复用源 Dataset</text>
-<text x="554" y="681" font-size="22" fill="#203848" text-anchor="start">发布 Evaluator / Rule</text>
-<text x="554" y="713" font-size="22" fill="#203848" text-anchor="start">固定定义、版本与绑定</text>
-<rect x="1000" y="565" width="380" height="190" rx="15" fill="#fff" stroke="#775a9c" stroke-width="2"/>
-<text x="1024" y="609" font-size="25" fill="#775a9c" text-anchor="start" font-weight="700">4  模型与映射绑定</text>
-<text x="1024" y="649" font-size="22" fill="#203848" text-anchor="start">解析项目中的指定模型</text>
-<text x="1024" y="681" font-size="22" fill="#203848" text-anchor="start">核对正式可用的输入</text>
-<text x="1024" y="713" font-size="22" fill="#203848" text-anchor="start">绑定不完整则保留设计</text>
-<polyline points="1190,390 1190,565" fill="none" stroke="#775a9c" stroke-width="2.8" marker-end="url(#a3)" stroke-linejoin="round"/>
-<polyline points="1000,660 910,660" fill="none" stroke="#775a9c" stroke-width="2.8" marker-end="url(#a3)" stroke-linejoin="round"/>
-<rect x="530" y="900" width="380" height="175" rx="15" fill="#fff" stroke="#a87024" stroke-width="2"/>
-<text x="554" y="944" font-size="25" fill="#a87024" text-anchor="start" font-weight="700">6  显式启动 Run</text>
-<text x="554" y="984" font-size="22" fill="#203848" text-anchor="start">正式实验重新调用应用</text>
-<text x="554" y="1016" font-size="22" fill="#203848" text-anchor="start">使用已发布配置</text>
-<text x="554" y="1048" font-size="22" fill="#203848" text-anchor="start">build 不自动启动 Run</text>
-<polyline points="720,755 720,900" fill="none" stroke="#a87024" stroke-width="2.8" marker-end="url(#a2)" stroke-linejoin="round"/>
-<rect x="652.0" y="815" width="136" height="29" rx="3" fill="#fbfcfc" stroke="none" stroke-width="2"/>
-<text x="720" y="835" font-size="20" fill="#a87024" text-anchor="middle">明确运行请求</text>
-<rect x="1000" y="900" width="380" height="175" rx="15" fill="#fff" stroke="#356eb2" stroke-width="2"/>
-<text x="1024" y="944" font-size="25" fill="#356eb2" text-anchor="start" font-weight="700">7  收集与解释</text>
-<text x="1024" y="984" font-size="22" fill="#203848" text-anchor="start">核对样本与指标覆盖</text>
-<text x="1024" y="1016" font-size="22" fill="#203848" text-anchor="start">保留原生结果、错误和缺分</text>
-<text x="1024" y="1048" font-size="22" fill="#203848" text-anchor="start">按本次目标交付</text>
-<polyline points="910,985 1000,985" fill="none" stroke="#356eb2" stroke-width="2.8" marker-end="url(#a0)" stroke-linejoin="round"/>
-<rect x="60" y="900" width="380" height="175" rx="12" fill="#fff7e9" stroke="#e8d6b8" stroke-width="2"/>
-<text x="80" y="934" font-size="21" fill="#a87024" text-anchor="start">模型绑定未完成时，</text>
-<text x="80" y="965" font-size="21" fill="#a87024" text-anchor="start">可按已有授权保留设计，</text>
-<text x="80" y="996" font-size="21" fill="#a87024" text-anchor="start">并独立发布 Dataset。</text>
-<rect x="60" y="1170" width="1320" height="145" rx="12" fill="#fff7e9" stroke="#e8d6b8" stroke-width="2"/>
-<text x="80" y="1204" font-size="21" fill="#a87024" text-anchor="start">贯穿各阶段：同一运行账本、证据引用与版本记录。</text>
-<text x="80" y="1235" font-size="21" fill="#a87024" text-anchor="start">采集成功项不重发；未知写入先对账；重试建立新尝试；共享 Rule 不自动覆盖。</text>
-<text x="80" y="1266" font-size="21" fill="#a87024" text-anchor="start">当前 AI 会话负责设计与解释，正式裁判负责评分，程序不在本地补分。</text>
-<text x="48" y="1398" font-size="17" fill="#5b7280" text-anchor="start">源 Dataset 与评价计划解耦；完整构建不要求先发布 Dataset，再采集应用。</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1495" viewBox="0 0 1200 1495" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">专项 Skill 从整理资料到交付评测结果</title><desc id="figure-desc">整理出 CaseSet 后可以单独发布 Dataset，或采集响应、设计、绑定并发布完整资产。正式运行需要明确请求。</desc>
+<defs><marker id="blue-head" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#245e98"/></marker><marker id="teal-head" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#116b70"/></marker><marker id="purple-head" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#65448b"/></marker><marker id="amber-head" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#825213"/></marker></defs>
+<g font-family="Microsoft YaHei, Segoe UI, sans-serif">
+<rect x="0" y="0" width="1200" height="1495" rx="0" fill="#f7fafb" stroke="none" stroke-width="1.6"/>
+<text x="52" y="62" text-anchor="start" font-size="35" font-weight="700" fill="#183344">专项 Skill 从整理资料到交付评测结果</text>
+<text x="52" y="99" text-anchor="start" font-size="21" font-weight="400" fill="#46606e">源用例共用，交付 Dataset 和准备完整评估资产是两条路径</text>
+<rect x="52" y="130" width="1096" height="116" rx="13" fill="#edf4fc" stroke="#7ea8d2" stroke-width="1.6"/>
+<text x="72" y="162" text-anchor="start" font-size="24" font-weight="700" fill="#245e98">01  整理来源，形成 CaseSet</text>
+<text x="72" y="193" text-anchor="start" font-size="21" font-weight="400" fill="#183344">读文档或表格，保留原题、参考、UID 和出处。</text>
+<path d="M600 246V276H286V349" fill="none" stroke="#245e98" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue-head)"/>
+<path d="M600 276H795V349" fill="none" stroke="#116b70" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#teal-head)"/>
+<text x="72" y="321" text-anchor="start" font-size="23" font-weight="700" fill="#245e98">只发布 Dataset</text>
+<text x="476" y="321" text-anchor="start" font-size="23" font-weight="700" fill="#116b70">完整构建评估资产</text>
+<rect x="52" y="349" width="352" height="151" rx="13" fill="#edf4fc" stroke="#7ea8d2" stroke-width="1.6"/>
+<text x="72" y="381" text-anchor="start" font-size="24" font-weight="700" fill="#245e98">发布 Dataset / Items</text>
+<text x="72" y="412" text-anchor="start" font-size="20" font-weight="400" fill="#183344">创建源样本并回查版本。</text>
+<text x="72" y="439" text-anchor="start" font-size="20" font-weight="400" fill="#183344">这条路径只依赖源用例，</text>
+<text x="72" y="466" text-anchor="start" font-size="20" font-weight="400" fill="#183344">可以独立交付数据集。</text>
+<rect x="456" y="349" width="692" height="127" rx="13" fill="#edf7f6" stroke="#77b8b7" stroke-width="1.6"/>
+<text x="476" y="381" text-anchor="start" font-size="24" font-weight="700" fill="#116b70">02  取得实际响应</text>
+<text x="476" y="412" text-anchor="start" font-size="21" font-weight="400" fill="#183344">核对平台能力、动作影响与授权。</text>
+<text x="476" y="441" text-anchor="start" font-size="21" font-weight="400" fill="#183344">逐题调用应用并保存结果。</text>
+<path d="M795 476V514" fill="none" stroke="#116b70" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#teal-head)"/>
+<rect x="456" y="514" width="692" height="129" rx="13" fill="#edf7f6" stroke="#77b8b7" stroke-width="1.6"/>
+<text x="476" y="546" text-anchor="start" font-size="24" font-weight="700" fill="#116b70">03  审阅证据并设计</text>
+<text x="476" y="577" text-anchor="start" font-size="21" font-weight="400" fill="#183344">逐题核对材料，单独设计初期四项评估器。</text>
+<text x="476" y="606" text-anchor="start" font-size="21" font-weight="400" fill="#183344">需要时补读，证据不足时记下缺口。</text>
+<path d="M795 643V682" fill="none" stroke="#116b70" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#teal-head)"/>
+<rect x="456" y="682" width="692" height="126" rx="13" fill="#f4eff9" stroke="#a994c9" stroke-width="1.6"/>
+<text x="476" y="714" text-anchor="start" font-size="24" font-weight="700" fill="#65448b">04  绑定模型和正式映射</text>
+<text x="476" y="745" text-anchor="start" font-size="21" font-weight="400" fill="#183344">解析项目中指定的模型，核对裁判可用的输入。</text>
+<text x="476" y="774" text-anchor="start" font-size="21" font-weight="400" fill="#183344">模型暂未绑定时可以保留设计。</text>
+<rect x="52" y="654" width="352" height="145" rx="13" fill="#fff6e7" stroke="#d6ae72" stroke-width="1.6"/>
+<text x="72" y="686" text-anchor="start" font-size="24" font-weight="700" fill="#825213">模型尚未绑定时</text>
+<text x="72" y="717" text-anchor="start" font-size="20" font-weight="400" fill="#183344">已获授权时，可单独</text>
+<text x="72" y="744" text-anchor="start" font-size="20" font-weight="400" fill="#183344">交付 Dataset，保留设计。</text>
+<path d="M456 721H404" fill="none" stroke="#825213" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 7" marker-end="url(#amber-head)"/>
+<path d="M229 654V501" fill="none" stroke="#825213" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 7" marker-end="url(#amber-head)"/>
+<path d="M795 808V847" fill="none" stroke="#65448b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#purple-head)"/>
+<rect x="456" y="847" width="692" height="135" rx="13" fill="#f4eff9" stroke="#a994c9" stroke-width="1.6"/>
+<text x="476" y="879" text-anchor="start" font-size="24" font-weight="700" fill="#65448b">05  发布并回查配置</text>
+<text x="476" y="910" text-anchor="start" font-size="21" font-weight="400" fill="#183344">创建或复用 Dataset。发布 Evaluator 和 Rule。</text>
+<text x="476" y="939" text-anchor="start" font-size="21" font-weight="400" fill="#183344">核对定义、版本和绑定，保存发布清单。</text>
+<path d="M795 982V1027" fill="none" stroke="#65448b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#purple-head)"/>
+<rect x="456" y="1027" width="692" height="48" rx="9" fill="#eaf3f1" stroke="#77b8b7" stroke-width="1.6"/>
+<text x="478" y="1059" text-anchor="start" font-size="22" font-weight="700" fill="#116b70">完整构建到此结束，评估资产可交付</text>
+<path d="M795 1075V1110" fill="none" stroke="#825213" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 7" marker-end="url(#amber-head)"/>
+<rect x="52" y="1110" width="1096" height="42" rx="8" fill="#e7edf1" stroke="none" stroke-width="1.6"/>
+<text x="72" y="1138" text-anchor="start" font-size="22" font-weight="700" fill="#183344">收到明确运行请求后，才开始正式实验</text>
+<rect x="52" y="1179" width="510" height="137" rx="13" fill="#fff6e7" stroke="#d6ae72" stroke-width="1.6"/>
+<text x="72" y="1211" text-anchor="start" font-size="24" font-weight="700" fill="#825213">06  启动正式 Run</text>
+<text x="72" y="1242" text-anchor="start" font-size="20" font-weight="400" fill="#183344">使用已发布的配置，重新调用应用。</text>
+<text x="72" y="1271" text-anchor="start" font-size="20" font-weight="400" fill="#183344">按已确认的范围和预算运行。</text>
+<path d="M562 1245H631" fill="none" stroke="#245e98" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue-head)"/>
+<rect x="631" y="1179" width="517" height="137" rx="13" fill="#edf4fc" stroke="#7ea8d2" stroke-width="1.6"/>
+<text x="651" y="1211" text-anchor="start" font-size="24" font-weight="700" fill="#245e98">07  收集并核对结果</text>
+<text x="651" y="1242" text-anchor="start" font-size="20" font-weight="400" fill="#183344">核对样本、指标和归属。</text>
+<text x="651" y="1271" text-anchor="start" font-size="20" font-weight="400" fill="#183344">保留原生结果、错误和缺分，按目标交付。</text>
+<rect x="52" y="1347" width="1096" height="113" rx="9" fill="white" stroke="#dbe5e9" stroke-width="1.6"/>
+<text x="72" y="1379" text-anchor="start" font-size="20" font-weight="400" fill="#46606e">全程保存执行账本、证据和版本。成功项复用，状态未知时先对账，重试保留旧记录。</text>
+<text x="72" y="1408" text-anchor="start" font-size="20" font-weight="400" fill="#46606e">共享 Rule 按原配置保留。源 Dataset 与评估计划分别管理。</text>
+<text x="72" y="1437" text-anchor="start" font-size="20" font-weight="400" fill="#46606e">AI 会话负责审阅与设计，绑定的模型负责正式评分，脚本记录原生结果。</text>
+</g>
 </svg>

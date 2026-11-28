@@ -4,20 +4,33 @@ sequenceDiagram
   participant B as BFF / runner
   participant A as Agent 应用
   participant J as 平台裁判任务
-  S->>L: 触发远程实验
-  L->>B: Dataset 信息与 payload
-  Note over B: 校验并启动后台任务
-  B-->>L: 202 受理（与后台开始无严格到达顺序）
-  B->>L: 读取 Dataset 与版本
-  L-->>B: 样本
-  Note over B: dataset.run_experiment 管理关联
-  loop 每条样本（图中为 HTTP/SSE 分支）
-    B->>A: 原问题与追踪上下文
-    A-->>B: SSE 响应和完成态
-    A-->>L: 异步观测导出
-    B-->>L: 独立业务状态投影 / 实验关联
+  rect rgb(237, 244, 252)
+    Note over S,B: 1 发起与受理
+    S->>L: 触发远程实验
+    L->>B: Dataset 信息与 payload
+    Note over B: 校验请求并启动后台任务
+    B-->>L: 202 仅表示受理
+    Note over L,B: 202 到达与后台启动无固定顺序
   end
-  Note over A,L: 响应、观测、投影没有全局入库顺序
-  L->>J: Rule 匹配与映射输入
-  J-->>L: 原生目标 Score
-  S->>L: 读取指定 Run 和 Score，核验归属
+  rect rgb(237, 247, 246)
+    Note over L,A: 2 执行样本与记录观测
+    B->>L: 读取 Dataset 与版本
+    L-->>B: 返回样本
+    Note over B,A: SDK 管理实验关联，task 逐条调用
+    loop 每条样本的 HTTP/SSE 分支
+      B->>A: 原问题与追踪上下文
+      A-->>B: SSE 响应和完成态
+      par Agent SDK 路径
+        A-->>L: 异步导出观测
+      and BFF 状态路径
+        B-->>L: 独立投影业务状态
+      end
+    end
+  end
+  rect rgb(244, 239, 249)
+    Note over S,J: 3 原生裁判评分
+    L->>J: 按 Rule 匹配目标并取数
+    J-->>L: 写入目标 Score
+    S->>L: 读取指定 Run 与 Score，核验归属
+  end
+  Note over S,J: 响应、两路观测和评分的实际完成顺序要分别核对

@@ -1,14 +1,23 @@
 flowchart TB
-  A[来源准备：CaseSet] -->|Dataset-only| B[独立发布 Dataset / Items 并读回]
-  B --> X[交付测试集]
-  A -->|完整构建| C[检查影响和授权，采集真实响应]
-  C --> D[全 UID 证据审阅与评价设计]
-  D --> E[模型与正式映射绑定]
-  E --> F[创建或复用源 Dataset]
-  F --> G[发布 Evaluator / Rule，读回并保存 bundle]
-  G --> H[资产交付：build 到此结束]
-  H -->|明确请求实际运行| I[正式 Run]
-  I --> J[读取原生结果，核对覆盖和归属]
-  J --> K[AI 解释，按本次目标交付]
-  E -. 绑定未完成，已有授权可独立交付 .-> B
-  C -. UNKNOWN .-> R[只读对账；有依据和授权才选择性重试]
+  A["01 整理来源，形成 CaseSet<br/>保留原题、参考、UID 和出处"]
+  subgraph ONLY["只发布 Dataset"]
+    B["发布 Dataset / Items，回查版本"] --> X["按目标交付数据集"]
+  end
+  subgraph BUILD["完整构建评估资产"]
+    C["02 核对能力、影响与授权，采集实际响应"]
+    D["03 按 UID 审阅证据，设计评估器"]
+    E["04 绑定指定模型与正式映射"]
+    F["05 创建或复用 Dataset，发布 Evaluator / Rule<br/>回查定义、版本和绑定，保存 bundle"]
+    H["完整构建结束，评估资产可交付"]
+    C --> D --> E --> F --> H
+  end
+  subgraph RUN["正式运行和结果收集"]
+    I["06 使用已发布配置启动 Run，重新调用应用"]
+    J["07 核对样本、指标和归属，保留原生结果和异常"]
+    I --> J
+  end
+  A --> B
+  A --> C
+  H -. 收到明确运行请求 .-> I
+  E -. 绑定未完成且已有授权时可独立交付 .-> B
+  C -. UNKNOWN .-> R["先查已有执行记录<br/>按证据、授权和预算选择性重试"]
